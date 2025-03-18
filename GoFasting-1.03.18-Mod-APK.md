@@ -1,4 +1,4 @@
-# GoFasting 1.03.18 Mod
+# GoFasting 1.03.18 Mod APK
 
 ![Image](https://github.com/user-attachments/assets/54409601-d320-49cb-8dbd-b321ed9f8324)
 
